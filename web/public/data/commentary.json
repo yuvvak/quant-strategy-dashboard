@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T17:34:19.441276+00:00",
-  "text": "Most recent rebalance (2026-11-23): rotated into XLE (Energy), XLK (Technology), XLV (Health Care). Fully invested - every selected sector cleared the cash hurdle. Strategy Sharpe ratio (net of costs, full history): 0.62 vs SPY 0.69.",
+  "generated_at": "2026-11-30T18:35:43.760680+00:00",
+  "text": "Most recent rebalance (2026-11-30): rotated into XLE (Energy), XLV (Health Care), XLK (Technology). Fully invested - every selected sector cleared the cash hurdle. Strategy Sharpe ratio (net of costs, full history): 0.63 vs SPY 0.70.",
   "is_ai_generated": false,
   "note": "Rule-based summary generated deterministically from the latest backtest output, not an LLM call."
 }

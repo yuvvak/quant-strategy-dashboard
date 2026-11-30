@@ -1,70 +1,70 @@
 {
   "period_start": "2014-01-02",
-  "period_end": "2026-11-23",
+  "period_end": "2026-11-30",
   "config": {
     "lookback_months": 12,
     "skip_month": true,
     "top_n": 3
   },
   "strategy": {
-    "total_return": 3.1758,
-    "annualized_return": 0.1173,
-    "annualized_vol": 0.1701,
-    "sharpe_ratio": 0.625,
+    "total_return": 3.2504,
+    "annualized_return": 0.1186,
+    "annualized_vol": 0.17,
+    "sharpe_ratio": 0.632,
     "max_drawdown": -0.3282
   },
   "benchmark_spy": {
-    "total_return": 3.8933,
-    "annualized_return": 0.1311,
+    "total_return": 3.9598,
+    "annualized_return": 0.1321,
     "annualized_vol": 0.1721,
-    "sharpe_ratio": 0.691,
+    "sharpe_ratio": 0.696,
     "max_drawdown": -0.3372
   },
   "benchmark_equal_weight": {
-    "total_return": 2.8314,
-    "annualized_return": 0.1098,
-    "annualized_vol": 0.1572,
-    "sharpe_ratio": 0.62,
+    "total_return": 2.9278,
+    "annualized_return": 0.1118,
+    "annualized_vol": 0.1571,
+    "sharpe_ratio": 0.631,
     "max_drawdown": -0.3634
   },
-  "generated_at": "2026-11-23T17:34:19.441157+00:00",
+  "generated_at": "2026-11-30T18:35:43.760529+00:00",
   "transaction_cost_bps": 10,
   "strategy_gross_of_costs": {
-    "total_return": 3.4678,
-    "annualized_return": 0.1231,
-    "annualized_vol": 0.1701,
-    "sharpe_ratio": 0.656,
+    "total_return": 3.5477,
+    "annualized_return": 0.1245,
+    "annualized_vol": 0.17,
+    "sharpe_ratio": 0.663,
     "max_drawdown": -0.3278
   },
   "risk_free_annual_avg": 0.0194,
   "extensions_tested": [
     {
       "label": "No-trade band (2pp) - cuts turnover, delays rotation",
-      "full_sharpe": 0.603,
-      "oos_sharpe": 0.637,
+      "full_sharpe": 0.61,
+      "oos_sharpe": 0.654,
       "full_sharpe_delta": -0.022,
-      "oos_sharpe_delta": -0.055
+      "oos_sharpe_delta": -0.054
     },
     {
       "label": "Volatility targeting (up to 1.5x, financing cost modelled)",
-      "full_sharpe": 0.554,
-      "oos_sharpe": 0.52,
+      "full_sharpe": 0.561,
+      "oos_sharpe": 0.535,
       "full_sharpe_delta": -0.071,
-      "oos_sharpe_delta": -0.172
+      "oos_sharpe_delta": -0.173
     },
     {
       "label": "Risk-parity weighting (inverse-vol instead of equal-weight)",
-      "full_sharpe": 0.607,
-      "oos_sharpe": 0.651,
-      "full_sharpe_delta": -0.018,
-      "oos_sharpe_delta": -0.041
+      "full_sharpe": 0.615,
+      "oos_sharpe": 0.669,
+      "full_sharpe_delta": -0.017,
+      "oos_sharpe_delta": -0.039
     },
     {
       "label": "Vol targeting + risk parity combined",
-      "full_sharpe": 0.543,
-      "oos_sharpe": 0.494,
-      "full_sharpe_delta": -0.082,
-      "oos_sharpe_delta": -0.198
+      "full_sharpe": 0.552,
+      "oos_sharpe": 0.512,
+      "full_sharpe_delta": -0.08,
+      "oos_sharpe_delta": -0.196
     }
   ],
   "selection_note": "Config selected by best Sharpe on TRAINING data only (start to 2021-01-01), never on the period it's evaluated over here - a walk-forward split, not a full-sample search. See walk_forward.test_strategy for genuinely out-of-sample performance. Absolute-momentum filter: a sector is only held if its trailing return beats the realised risk-free/cash return over the same window; otherwise that sleeve sits in cash. Net of an assumed 10bps transaction cost per unit of portfolio turnover (see strategy_gross_of_costs for the zero-cost comparison). Four further extensions (no-trade band, vol targeting, leveraged vol targeting, risk-parity weighting) were implemented and evaluated through this same walk-forward split - see extensions_tested: none improved Sharpe, so all are left off by default. Kept in the code as opt-in parameters rather than deleted, since a documented negative result is still a result.",
@@ -75,30 +75,30 @@
     ],
     "test_period": [
       "2021-01-01",
-      "2026-11-23"
+      "2026-11-30"
     ],
     "test_strategy": {
-      "total_return": 1.1902,
-      "annualized_return": 0.1425,
-      "annualized_vol": 0.1652,
-      "sharpe_ratio": 0.692,
+      "total_return": 1.2294,
+      "annualized_return": 0.1455,
+      "annualized_vol": 0.165,
+      "sharpe_ratio": 0.708,
       "max_drawdown": -0.1738
     },
     "test_benchmark_spy": {
-      "total_return": 1.0889,
-      "annualized_return": 0.1334,
-      "annualized_vol": 0.1688,
-      "sharpe_ratio": 0.632,
+      "total_return": 1.1173,
+      "annualized_return": 0.1355,
+      "annualized_vol": 0.1687,
+      "sharpe_ratio": 0.644,
       "max_drawdown": -0.245
     },
     "test_benchmark_equal_weight": {
-      "total_return": 0.9861,
-      "annualized_return": 0.1237,
-      "annualized_vol": 0.1441,
-      "sharpe_ratio": 0.655,
+      "total_return": 1.0361,
+      "annualized_return": 0.128,
+      "annualized_vol": 0.144,
+      "sharpe_ratio": 0.682,
       "max_drawdown": -0.1919
     }
   },
   "backtest_start": "2014-01-02",
-  "backtest_end": "2026-11-23"
+  "backtest_end": "2026-11-30"
 }
